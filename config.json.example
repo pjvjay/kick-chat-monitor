@@ -1,0 +1,21 @@
+{
+  "channel_name": "destiny",
+  "chatroom_id": 1764849,
+  "pusher_app_key": "32cbd69e4b950bf97679",
+  "pusher_url_template": "wss://ws-us2.pusher.com/app/{app_key}?protocol=7&client=js&version=8.4.0-rc2&flash=false",
+  "watchwords": [
+    "what"
+  ],
+  "case_sensitive": false,
+  "show_all_messages": false,
+  "reconnect_delay_seconds": 5,
+  "max_reconnect_attempts": 50,
+  "logging": {
+    "enabled": true,
+    "log_dir": "logs",
+    "log_matches": true,
+    "log_all_messages": false,
+    "log_events": true,
+    "rotate_daily": true
+  }
+}
